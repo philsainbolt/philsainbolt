@@ -6,8 +6,8 @@
 
 **Hi, I'm Phil.**
 
-I build agents, MCP servers and internal knowledge tools that people use. I also untangle legacy code. Data background; learned to engineer by arguing with AI.
+i build agents, MCP servers and internal knowledge tools that people use. i also untangle legacy code. data background.. learned to engineer by arguing with AI.
 
-Off the keyboard: jiu-jitsu, surfing, and a long-retired rugby and football career.
+off the keyboard.. jiu-jitsu, surfing, and a long-retired rugby and football career.
 
 **Elsewhere:** [Ba Intelligence](https://ba-intelligence.com) · [LinkedIn](https://www.linkedin.com/in/philliphin/)
