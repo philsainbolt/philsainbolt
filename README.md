@@ -1,7 +1,7 @@
 <p align="center">
   <img src="https://media.giphy.com/media/xX1dwuf8LN9YI/giphy.gif" alt="Shipping to prod without tests" width="400">
   <br>
-  <em>Shipping to prod without tests.</em>
+  <em>shipping to prod without tests..</em>
 </p>
 
 **hi, i'm phil.**
